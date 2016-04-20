@@ -11,7 +11,7 @@
 - [The flag icon is red! What is wrong?](#the-flag-icon-is-red-what-is-wrong)
 - [How to deal with ajax.googleapis.com?](#how-to-deal-with-ajaxgoogleapiscom)
 - [How to find relevant information about a bug](#how-to-find-relevant-information-about-a-bug)
-- [How do I change the keyboard shortcut to open the menu?](#how-do-i-change-the-keyboard-shortcut-to-open-the-menu)
+- [How do I configure RequestPolicy's keyboard shortcuts?](#how-do-i-configure-requestpolicys-keyboard-shortcuts)
 - [What are RequestPolicy's configuration settings on `about:config`?](#what-are-requestpolicys-configuration-settings-on-aboutconfig)
 
 <!-- /MarkdownTOC -->
@@ -156,12 +156,14 @@ If disabling all addons didn't help, you can do the following:
 
 ---------------------------------------------
 
-### How do I change the keyboard shortcut to open the menu?
+### How do I configure RequestPolicy's keyboard shortcuts?
 
-Keyboard shortcuts can be disabled, or changed. Go to `about:config` from you address bar, then edit the value for these preferences:
+All of RequestPolicy's keyboard shortcuts can be disabled, or changed. Go to `about:config` from you address bar, and search for the following preferences:
 
     extensions.requestpolicy.keyboardShortcuts.openMenu.enabled
     extensions.requestpolicy.keyboardShortcuts.openMenu.combo
+    extensions.requestpolicy.keyboardShortcuts.openRequestLog.enabled
+    extensions.requestpolicy.keyboardShortcuts.openRequestLog.combo
 
 To change the keyboard combination, set the `combo` pref. If the pref's value is `"default"`, the default combination is used. Otherwise the format is `"[modifiers] [key]"`. Modifiers must be separated by spaces. The `[key]` must be a single letter. There may be modifiers of any number, even zero. Available modifiers:
 
@@ -187,10 +189,10 @@ Here is a list of RequestPolicy's settings that can be edited by going to `about
  * `extensions.requestpolicy.indicateBlacklistedObjects`
  * `extensions.requestpolicy.indicateBlockedObjects`
  * `extensions.requestpolicy.initialSetupDialogShown`
- * `extensions.requestpolicy.keyboardShortcuts.openMenu.combo`
-   * The keyboard combination for opening the RequestPolicy menu. See the FAQ for details.
- * `extensions.requestpolicy.keyboardShortcuts.openMenu.enabled`
-   * Set to `false` to disable the keyboard shortcut
+ * `extensions.requestpolicy.keyboardShortcuts.***.combo`
+   * The keyboard combination for a keyboard shortcut, e.g. the "open menu" shortcut. See the FAQ for details.
+ * `extensions.requestpolicy.keyboardShortcuts.***.enabled`
+   * Set to `false` to disable the corresponding keyboard shortcut.
  * `extensions.requestpolicy.lastAppVersion`
  * `extensions.requestpolicy.lastVersion`
  * `extensions.requestpolicy.log`
