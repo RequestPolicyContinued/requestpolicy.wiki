@@ -88,7 +88,7 @@ cd /moz
 # get the source (also takes quite long)
 hg clone https://hg.mozilla.org/mozilla-central/
 # alternatively you can use git:
-# git clone https://git.mozilla.org/integration/gecko-dev.git mozilla-central
+# git clone https://github.com/mozilla/gecko-dev.git mozilla-central
 
 cd mozilla-central/
 sudo ./mach bootstrap
