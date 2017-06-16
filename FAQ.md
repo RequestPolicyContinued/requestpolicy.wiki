@@ -11,7 +11,7 @@
 - [The flag icon is red! What is wrong?](#the-flag-icon-is-red-what-is-wrong)
 - [How to deal with ajax.googleapis.com?](#how-to-deal-with-ajaxgoogleapiscom)
 - [How to find relevant information about a bug](#how-to-find-relevant-information-about-a-bug)
-- [How do I configure RequestPolicy's keyboard shortcuts?](#how-do-i-configure-requestpolicys-keyboard-shortcuts)
+- [What are the default keyboard shortcuts and how do I change them?](#what-are-the-default-keyboard-shortcuts-and-how-do-i-change-them)
 - [What are RequestPolicy's configuration settings on `about:config`?](#what-are-requestpolicys-configuration-settings-on-aboutconfig)
 
 <!-- /MarkdownTOC -->
@@ -156,9 +156,10 @@ If disabling all addons didn't help, you can do the following:
 
 ---------------------------------------------
 
-### How do I configure RequestPolicy's keyboard shortcuts?
+### What are the default keyboard shortcuts and how do I change them?
+By default, the RequestPolicy menu can be opened with `alt shift R`, and the Request Log keyboard shortcut is disabled. The `Allow`, `Deny`, and `Options` buttons in the redirect notification bar can be activated with `ctrl-a`, `ctrl-d`, and `ctrl-o` access keys repspectively.
 
-All of RequestPolicy's keyboard shortcuts can be disabled, or changed. Go to `about:config` from you address bar, and search for the following preferences:
+All of RequestPolicy's keyboard shortcuts can be disabled, or changed (the button access keys cannot however). Go to `about:config` from you address bar, and search for the following preferences:
 
     extensions.requestpolicy.keyboardShortcuts.openMenu.enabled
     extensions.requestpolicy.keyboardShortcuts.openMenu.combo
