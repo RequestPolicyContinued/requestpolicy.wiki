@@ -11,6 +11,8 @@ You will need:
 
 * Git
 
+Installation on Debian-based systems:
+
 ```bash
 sudo apt-get install git
 ```
@@ -28,14 +30,16 @@ The command will create a directory called `requestpolicy`.
 
 ## Building the addon
 
-You will need:
+You will need a sufficiently recent versions of `nodejs` and `npm`. Installation via package manager is documented [here](https://nodejs.org/en/download/package-manager/).
+
+In addition you will need:
 
 * [GNU Make](https://www.gnu.org/software/make/)
-* [Zip](http://www.info-zip.org/Zip.html)
-* [`preprocess.py`](https://github.com/trentm/preprocess)
+
+Installation on Debian-based systems:
 
 ```bash
-sudo apt-get install make zip preprocess
+sudo apt-get install make
 ```
 
 To build the XPI run
@@ -50,6 +54,8 @@ make
 You will need:
 
 * `virtualenv`
+
+Installation on Debian-based systems:
 
 ```bash
 sudo apt-get install python-virtualenv
@@ -116,9 +122,13 @@ Not all of those domains are used at the moment, but they will, so add them all.
 Now you need:
 
 * `virtualenv`
+* [Zip](http://www.info-zip.org/Zip.html)
+* [`preprocess.py`](https://github.com/trentm/preprocess)
+
+Installation on Debian-based systems:
 
 ```bash
-sudo apt-get install python-virtualenv
+sudo apt-get install python-virtualenv zip preprocess
 ```
 
 Run all marionette UI tests:
