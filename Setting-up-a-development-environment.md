@@ -3,7 +3,7 @@
 
 Developing RequestPolicy requires some prerequisites. If you only want to build the XPI file, possibly with some changes, you need only a few things.
 
-A full development environment, on the other hand, includes an environment for running all unit tests. In case of the full dev environment you'll need to prepare much more, so that I recommend you to create a chroot directory.
+A full development environment, on the other hand, includes an environment for running all tests. In case of the full dev environment you'll need to prepare much more, so that I recommend you to create a chroot directory.
 
 ## Getting the Source Code
 
@@ -68,11 +68,11 @@ make run
 ```
 
 
-## Running unit tests
+## Running tests
 
-Setting up an environment for unit testing is optional. You probably won't need it if you do just a few changes to the code.
+Setting up an environment for testing is optional. You probably won't need it if you do just a few changes to the code.
 
-### xpcshell tests
+### xpcshell unit tests
 
 #### Getting and building firefox
 
@@ -95,13 +95,13 @@ sudo ./mach bootstrap
 ./mach build
 ```
 
-Run all tests:
+Run all xpcshell tests:
 
 ```bash
 ./tests/run-xpcshell-tests.sh
 ```
 
-### Marionette
+### Marionette UI tests
 
 To run Marionette tests you currently need to manually set up a Web Server (port 80), including support for PHP. The web server's root directory has to be `test/content/`.
 
@@ -121,7 +121,7 @@ Now you need:
 sudo apt-get install python-virtualenv
 ```
 
-Run all marionette tests:
+Run all marionette UI tests:
 
 ```bash
 make marionette
