@@ -30,17 +30,15 @@ The command will create a directory called `requestpolicy`.
 
 ## Building the addon
 
-You will need a sufficiently recent versions of `nodejs` and `npm`. Installation via package manager is documented [here](https://nodejs.org/en/download/package-manager/).
+You will need:
 
-In addition you will need:
-
+* [Node.js](https://nodejs.org/) (at least version 6.x)
 * [GNU Make](https://www.gnu.org/software/make/)
 
 Installation on Debian-based systems:
 
-```bash
-sudo apt-get install make
-```
+* For Node.js follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+* For GNU make run `sudo apt-get install make`
 
 To build the XPI run
 
