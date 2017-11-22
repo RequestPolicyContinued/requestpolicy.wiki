@@ -59,11 +59,13 @@ Installation on Debian-based systems:
 sudo apt-get install python-virtualenv
 ```
 
-* Firefox Nightly
+* Firefox Developer Edition
 
-Download the file you need from [Mozilla's FTP server](https://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/). Extract the files into `${rp_root_dir}/.mozilla/software/firefox/nightly/`. The binary file named `firefox` should be directly in that directory.
+Because the make process don't sign the XPI, a nightly build or developer edition of Firefox is needed. At this time, Firefox 57+ doesn't support Request Policy so the best option is to download an older version of the developer edition.
 
-**Hint:** If you want, you could also install Fx Nightly elsewhere and create a symlink from `${rp_root_dir}/.mozilla/software/firefox/nightly/` to that directory.
+Download the file you need from [Mozilla's FTP server](https://download-installer.cdn.mozilla.net/pub/devedition/releases/) (Firefox version < 57). Extract the files into `${rp_root_dir}/dev_env/browsers/firefox/default-rp-dev`. The binary file named `firefox` should be directly in that directory.
+
+**Hint:** If you want, you could also install Fx Nightly elsewhere and create a symlink from `${rp_root_dir}/dev_env/browsers/firefox/default-rp-dev` to that directory.
 
 When you're done:
 
