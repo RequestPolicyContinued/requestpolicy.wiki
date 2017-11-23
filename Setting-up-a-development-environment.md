@@ -139,6 +139,13 @@ make marionette
 
 This will automatically download the python packages into a virtualenv directory.
 
+### Mocha Unit Tests
+
+Some JS unit tests are available under /tests/unit.
+To launch them with Mocha:
+```bash
+make mocha
+```
 
 ---
 
