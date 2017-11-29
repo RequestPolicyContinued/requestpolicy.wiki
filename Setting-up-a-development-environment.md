@@ -47,7 +47,7 @@ make
 ```
 
 
-## Running Firefox and RP with Mozrunner
+## Running Firefox and RPC with Mozrunner
 
 You will need:
 
@@ -59,13 +59,24 @@ Installation on Debian-based systems:
 sudo apt-get install python-virtualenv
 ```
 
-* Firefox Developer Edition
+### Isolated Firefox installation
 
-Because the make process don't sign the XPI, a nightly build or developer edition of Firefox is needed. At this time, Firefox 57+ doesn't support Request Policy so the best option is to download an older version of the developer edition.
+In order to not mess up your daily environment, the build and test processes use an isolated binary and Firefox's profile. Multiples Firefox versions can also be installed for testing purpose.
 
-Download the file you need from [Mozilla's FTP server](https://download-installer.cdn.mozilla.net/pub/devedition/releases/) (Firefox version < 57). Extract the files into `${rp_root_dir}/dev_env/browsers/firefox/default-rp-dev`. The binary file named `firefox` should be directly in that directory.
+#### Download Firefox for RPC
 
-**Hint:** If you want, you could also install Fx Nightly elsewhere and create a symlink from `${rp_root_dir}/dev_env/browsers/firefox/default-rp-dev` to that directory.
+Because the make process don't sign the XPI, a nightly build or developer edition of Firefox is needed. Those versions can be downloaded for Mozilla's FTP server. For testing purpose, you should at least download:
+* latest ESR nightly build ([here](https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-esr52-l10n/))
+* latest nightly build ([here](https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central/))
+**Note: At the moment, Firefox 57+ doesn't support Request Policy so the best option is to download an older version of the developer edition from [here](https://download-installer.cdn.mozilla.net/pub/devedition/releases/)**
+
+1. Download the wanted versions tar.bz2 archive according to your OS, architecture (i686 for 32-bits, x86_64 for 64-bits) and language.
+2. Extract the files into `${rp_root_dir}/dev_env/browsers/firefox/<firefox_version>` (for instance replace <firefox_version> with "ff-52.5.1-esr-linux-i686")
+3. Make a symlink to the default version you want to use (so you can change easily later):
+```bash
+cd ${rp_root_dir}/dev_env/browsers/firefox/
+ln -sf ./<firefox_version> default-rp-dev
+```
 
 When you're done:
 
