@@ -33,6 +33,7 @@ The command will create a directory called `requestpolicy`.
 You will need:
 
 * [Node.js](https://nodejs.org/) (at least version 8.x)
+* [npm](https://www.npmjs.com/)
 * [GNU Make](https://www.gnu.org/software/make/)
 
 Installation on Debian-based systems:
