@@ -5,43 +5,14 @@ Developing RequestPolicy requires some prerequisites. If you only want to build 
 
 A full development environment, on the other hand, includes an environment for running all tests. In case of the full dev environment you'll need to prepare much more, so that I recommend you to create a chroot directory.
 
-## Getting the Source Code
-
-You will need:
-
-* Git
-
-Installation on Debian-based systems:
-
-```bash
-sudo apt-get install git
-```
-
----
-
-We use `git` as our version control system. This is how to get the code:
-
-```bash
-git clone https://github.com/RequestPolicyContinued/requestpolicy.git
-```
-
-The command will create a directory called `requestpolicy`.
-
-
 ## Building the addon
 
-You will need:
+At first you need to…
 
-* [Node.js](https://nodejs.org/) (at least version 8.x)
-* [npm](https://www.npmjs.com/)
-* [GNU Make](https://www.gnu.org/software/make/)
+* [get (clone) the source code](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Getting-the-Source-Code)
+* install the [build requirements](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Build-Requirements)
 
-Installation on Debian-based systems:
-
-* For Node.js follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
-* For GNU make run `sudo apt-get install make`
-
-To build the XPI run
+Then, to build the XPI, run
 
 ```bash
 make
