@@ -11,7 +11,11 @@ Then, to build the XPI, run
 make
 ```
 
-This will install required Node.js packages (see `devDependencies` in [`package.json`](https://github.com/RequestPolicyContinued/requestpolicy/blob/develop/package.json)) and build the add-on.
+`make` will do the following:
+
+* install required Node.js packages (see `devDependencies` in [`package.json`](https://github.com/RequestPolicyContinued/requestpolicy/blob/develop/package.json))
+* build the add-on
+* package the built files into `dist/requestpolicy-*.xpi`, which can be used for easy installation of RP into your web browser (e.g. Firefox).
 
 On the first run, CLI output looks like this: (as of October 12, 2018)
 
