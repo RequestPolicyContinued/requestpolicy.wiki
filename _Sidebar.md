@@ -1,0 +1,20 @@
+- [Home](https://github.com/RequestPolicyContinued/requestpolicy/wiki)
+- [About](https://github.com/RequestPolicyContinued/requestpolicy/wiki/About)
+- [Help & Support](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Help-and-Support)
+- **Documentation**
+  - [Quick Start](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Quickstart)
+  - [FAQ](https://github.com/RequestPolicyContinued/requestpolicy/wiki/FAQ)
+  - benefits of using RP
+    - [Privacy](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Privacy)
+    - [Security](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Security)
+  - miscellaneous
+    - [What is prefetching?](https://github.com/RequestPolicyContinued/requestpolicy/wiki/What-is-prefetching)
+    - [Rules](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Rules)
+    - [risk of trusting subdomains](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Risk-of-trusting-subdomains)
+- [Contributing](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Contributing)
+- [Development](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Dev)
+  - [basics](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Development-Basics)
+  - [set up a development environment](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Setting-up-a-development-environment)
+  - [working with the source code](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Working-with-the-Source-Code)
+  - [in-depth information](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Dev-in-depth)
+  - [reference](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Background-information-for-developers)
