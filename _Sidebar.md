@@ -16,7 +16,7 @@
   - [Release Archive](Downloading)
   - basics
     - [Building the Add-on](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Building)
-    - [Installing the Add-on](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Building)
+    - [Installing the Add-on](Installing)
     - [setting up a dev environment](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Setting-up-a-development-environment)
     - [working with the source code](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Working-with-the-Source-Code)
     - [misc. basic infos](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Development-Basics)
