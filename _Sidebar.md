@@ -13,6 +13,7 @@
     - [risk of trusting subdomains](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Risk-of-trusting-subdomains)
 - [Contributing](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Contributing)
 - [Development](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Dev)
+  - [Release Archive](Downloading)
   - [Building the Add-on](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Building)
   - [basics](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Development-Basics)
   - [set up a development environment](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Setting-up-a-development-environment)
