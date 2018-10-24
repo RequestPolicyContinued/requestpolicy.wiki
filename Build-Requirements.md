@@ -10,6 +10,12 @@ These are the requirements for being able to build RequestPolicy:
 If you're running a **Debian**-based system, you may use the following instructions:
 
 * For Node.js follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+
+On Debian testing i.e. Buster and latter, you already have 
+nodejs at 8.11.2~dfsg-1 . If you are on stretch look at Debian backports to get the latest build. 
+
+https://tracker.debian.org/pkg/nodejs
+
 * For GNU make run `sudo apt-get install make`
 
 ## checking the installed version (optional)
