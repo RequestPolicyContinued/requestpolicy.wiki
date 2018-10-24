@@ -24,6 +24,20 @@ On **Debian testing (buster) or later** you can simply run `sudo apt-get install
 
 On **Debian stable (stretch)** the `npm` package is missing, so please follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
 
+Update - 25/10/2018 - NPM backporting is in progress, hopefully in a week or two. 
+
+See https://salsa.debian.org/js-team/npm/wikis/home . 
+
+So once this is done the only thing one would have to do in Debian stretch is enable [backports](https://wiki.debian.org/Backports) to your hardware architecture, update the package index by running something 
+
+`$ sudo apt update`  OR 
+
+`$ sudo aptitude update` OR 
+
+`$ sudo apt-get update` 
+
+update existing packages so there's a better migration path to Buster when it's released and can install npm when it's ready there. Nodejs can already be installed.
+
 In general you can take a look at the columns on the left-hand side of `https://tracker.debian.org/pkg/*` to get a sense of the version numbers. This can be done with any debian package.
 
 ## checking the installed version (optional)
