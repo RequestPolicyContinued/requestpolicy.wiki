@@ -14,7 +14,7 @@ If you're running a **Debian**-based system, you may use the following instructi
 On Debian testing i.e. Buster and latter, you already have 
 nodejs at 8.11.2~dfsg-1 . If you are on stretch look at Debian backports to get the latest build. 
 
-https://tracker.debian.org/pkg/nodejs
+See https://tracker.debian.org/pkg/nodejs and look at the columns on the left-hand side of the page to get a sense of the version numbers. This can be done with all packages. 
 
 * For GNU make run `sudo apt-get install make`
 
