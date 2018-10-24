@@ -7,16 +7,24 @@ These are the requirements for being able to build RequestPolicy:
 * [GNU Make](https://www.gnu.org/software/make/)
 * an internet connection to be able to download Node.js packages using NPM
 
+## Debian-based systems
+
 If you're running a **Debian**-based system, you may use the following instructions:
 
-* For Node.js follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+### GNU make
 
-On Debian testing i.e. Buster and latter, you already have 
-nodejs at 8.11.2~dfsg-1 . If you are on stretch look at Debian backports to get the latest build. 
+simply run `sudo apt-get install make`
 
-See https://tracker.debian.org/pkg/nodejs and look at the columns on the left-hand side of the page to get a sense of the version numbers. This can be done with all packages. 
+### Node.js and npm
 
-* For GNU make run `sudo apt-get install make`
+On **Debian testing (buster) or later** you can simply run `sudo apt-get install nodejs npm`. This will install these packages:
+
+* https://tracker.debian.org/pkg/nodejs
+* https://tracker.debian.org/pkg/npm
+
+On **Debian stable (stretch)** the `npm` package is missing, so please follow the official [installation guide](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+
+In general you can take a look at the columns on the left-hand side of `https://tracker.debian.org/pkg/*` to get a sense of the version numbers. This can be done with any debian package.
 
 ## checking the installed version (optional)
 
