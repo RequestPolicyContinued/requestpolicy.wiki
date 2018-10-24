@@ -1,4 +1,4 @@
-# Development Basics
+# development basics (misc. information)
 
 ## the source code
 
