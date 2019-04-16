@@ -11,6 +11,7 @@
     - [What is prefetching?](https://github.com/RequestPolicyContinued/requestpolicy/wiki/What-is-prefetching)
     - [Rules](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Rules)
     - [risk of trusting subdomains](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Risk-of-trusting-subdomains)
+    - [user interface elements](https://github.com/RequestPolicyContinued/requestpolicy/wiki/user-interface-elements) (WIP)
 - [Contributing](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Contributing)
 - [Development](https://github.com/RequestPolicyContinued/requestpolicy/wiki/Dev)
   - [Release Archive](Downloading)
