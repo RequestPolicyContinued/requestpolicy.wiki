@@ -4,7 +4,7 @@
 
 ## main menu
 * left column
-  * [”other origins“](https://github.com/RequestPolicyContinued/requestpolicy/wiki/other-origins)
+  * ”[other origins](https://github.com/RequestPolicyContinued/requestpolicy/wiki/other-origins)“ (WIP)
   * …
 * main content
   * …
